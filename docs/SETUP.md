@@ -4,8 +4,16 @@
 
 ## ครั้งแรก
 
+เปิด PowerShell แล้ววางคำสั่งเดียวนี้ (เปลี่ยน `<url โปรเจกต์เกม>`):
+
 ```powershell
-powershell -ExecutionPolicy Bypass -File setup.ps1 -Repo https://github.com/<owner>/<repo>.git
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Punt-Deltatech/RobloxGit/main/setup.ps1).TrimStart([char]0xFEFF))) -Repo <url โปรเจกต์เกม>
+```
+
+ถ้ามีไฟล์ `setup.ps1` ในเครื่องแล้ว:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File setup.ps1 -Repo <url โปรเจกต์เกม>
 ```
 
 สคริปต์จะ:
